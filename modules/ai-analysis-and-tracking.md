@@ -1,4 +1,4 @@
-[<- Back to BananaAI Overview](../README.md) | **AI Analysis & Batch Tracking** | [Architecture, Security & Buyout](desktop-architecture-and-security.md)
+[<- Back to BananaAI Overview](../README.md) | **Live App Screen Tour** | [Architecture, Security & Buyout](desktop-architecture-and-security.md)
 
 <p align="center">
   <picture>
@@ -8,10 +8,10 @@
   </picture>
 </p>
 
-<h1 align="center">AI Analysis, Batch Tracking & Reporting</h1>
+<h1 align="center">Live Application Screen Tour (9 Real Views)</h1>
 
 <p align="center">
-  <strong>End-to-end grower and quality-manager workflow across 7 verified desktop screens.</strong>
+  <strong>Every screenshot below comes directly from the running .NET 10 Windows desktop application, walking from sign-in through AI classification, batch tracking, and farm reports.</strong>
 </p>
 
 <p align="center">
@@ -23,44 +23,54 @@
 
 ---
 
-## Workflow Tour
+## Screen-by-Screen Tour
 
-### 1. Harvest Dashboard
-See analyzed image totals, tracked harvest batches, active quality concerns, ripeness distribution donut breakdown, and upcoming ripeness windows on one clear screen.
+### 1. Sign In
+Split-pane local authentication screen with password visibility toggle and lockout protection, backed by local SQLite credentials.
 
-![BananaAI Harvest Dashboard](../assets/screens/bananaai-dashboard.png)
+![BananaAI Live Sign In](../assets/screens/01-sign-in.png)
 
-### 2. AI Variety, Ripeness & Surface Quality Estimation
-Upload a photo to receive structured JSON predictions from Google Gemini (`Cavendish`, `Lakatan`, `Latundan`, `Saba`), peel ripeness stage, and visible quality indicators (spots, bruising, discoloration). The interface keeps **unconfirmed AI estimates** clearly separated from **human-confirmed observations**.
+### 2. Create Account
+Onboarding screen with password strength enforcement, optional farm or organization name, user role selection, and privacy notice acknowledgement.
 
-![BananaAI Analysis Complete](../assets/screens/bananaai-analyze.png)
+![BananaAI Live Create Account](../assets/screens/02-create-account.png)
 
-### 3. Batch Progression Timeline & Provenance (`LK-018`)
-Assign analyzed photos directly to a tracked harvest batch, inspect predicted vs. actual target ripeness dates, and review a chronological photo timeline showing who confirmed each physical inspection.
+### 3. Harvest Dashboard
+Gives quality managers an immediate snapshot on launch: total images analyzed, tracked batches, quality concerns, a live ripeness distribution donut chart, and batches approaching target ripeness.
 
-![BananaAI Batch Detail LK-018](../assets/screens/bananaai-batch-detail.png)
+![BananaAI Live Dashboard](../assets/screens/03-dashboard.png)
 
-### 4. Ripeness Tracking Across Active Batches
-Monitor how many tracked batches are `Unripe`, `Turning`, `Ripe`, or `Overripe`, flag overdue target windows, and jump directly into any batch to log a fresh observation.
+### 4. Analyze Image (3-Step Photo Analysis)
+Guides operators through uploading a banana photo (JPG/PNG up to 10 MB) for structured AI estimation of Philippine variety (`Cavendish`, `Lakatan`, `Latundan`, `Saba`), current peel ripeness, and visible surface defects, while keeping AI estimates explicitly distinct from physical observations.
 
-![BananaAI Ripeness Tracking](../assets/screens/bananaai-ripeness.png)
+![BananaAI Live Analyze Image](../assets/screens/04-analyze-image.png)
 
-### 5. Searchable Banana Records & Quick Actions
-Filter all batches by variety, ripeness stage, first observation date, or tracking status (`All`, `Tracking`, `Needs review`, `Archived`), with row-level actions to view, add observations, or archive.
+### 5. Banana Records & Batch Filtering
+Search and filter every tracked batch by variety, ripeness stage, visible quality, tracking status, or sort order, with pagination and direct CSV export.
 
-![BananaAI Banana Records](../assets/screens/bananaai-records.png)
+![BananaAI Live Banana Records](../assets/screens/05-banana-records.png)
 
-### 6. Full Analysis History & Export
-Search every past image classification by analysis ID or batch code, filter by variety or outcome, and export records cleanly for external spreadsheets or farm logs.
+### 6. Ripeness Tracking
+Focuses on ripeness progression across active batches with confidence percentages, quality flags, and quick detail inspection so growers spot overripe lots early.
 
-![BananaAI Analysis History](../assets/screens/bananaai-history.png)
+![BananaAI Live Ripeness Tracking](../assets/screens/06-ripeness-tracking.png)
 
-### 7. Farm Quality & Activity Reports
-Summarize farm-wide ripeness distribution, observed vs. flagged batch activity, and top tracked batches in a structured report view ready for export.
+### 7. Analysis History
+Chronological log of every analyzed image with photo thumbnails, sortable columns, variety and quality filters, and one-click CSV export.
 
-![BananaAI Reports](../assets/screens/bananaai-reports.png)
+![BananaAI Live Analysis History](../assets/screens/07-analysis-history.png)
 
-*(All screenshots display illustrative sample data.)*
+### 8. Farm Quality Reports
+Summarizes total analyses across quality tiers (`Good`, `Fair`, `Poor`), counts per banana variety, recent quality alerts, and highest-confidence classifications with CSV export.
+
+![BananaAI Live Reports](../assets/screens/08-reports.png)
+
+### 9. Settings, Theme & Local DPAPI Security
+Lets each operator switch between Light, Dark, and System appearance, manage their AI configuration and account, and view local SQLite and Windows DPAPI credential protections.
+
+![BananaAI Live Settings](../assets/screens/09-settings.png)
+
+*(All screenshots are captured from the running Windows desktop application using sample data.)*
 
 ---
 

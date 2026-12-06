@@ -18,13 +18,13 @@
   <img alt="Availability: Complete Source-Code Buyout (AS-IS)" src="https://img.shields.io/badge/Availability-Source--Code%20Buyout%20(AS--IS)-EA580C?style=for-the-badge">
 </p>
 
-> **Public Showcase Only:** **BananaAI** is feature-complete, frozen, and offered for **Complete Source-Code Buyout (AS-IS)**. Source code and compiled binaries are proprietary and are not publicly distributed.
+> **Public Showcase Only:** **BananaAI** is feature-complete, frozen, and offered for **Complete Source-Code Buyout (AS-IS)**. Source code and compiled binaries are proprietary and are not publicly distributed. All screenshots below are captured from the live running `.NET 10` Windows application (not design mockups).
 
 ---
 
 ## Built for Growers, Packing Bays & Agri-Researchers
 
-**BananaAI** is a standalone Windows desktop application built by **BA1Z3R Digital Studio**. Operators upload a photo to get structured AI estimates for **Cavendish, Lakatan, Latundan, or Saba** variety, current peel ripeness, and surface defects, then record human-confirmed physical observations over time to track each harvest batch toward its target ripeness window.
+**BananaAI** is a standalone Windows desktop application built by **BA1Z3R Digital Studio**. Operators upload a photo to get structured AI estimates for **Cavendish, Lakatan, Latundan, or Saba** variety, current peel ripeness, and surface defects, then track harvest batches across time and export structured quality reports.
 
 ---
 
@@ -47,14 +47,14 @@
 <table>
   <thead>
     <tr>
-      <th width="50%" align="center">1. AI Analysis, Batch Tracking & Reporting</th>
-      <th width="50%" align="center">2. Desktop Architecture, Security & Buyout Package</th>
+      <th width="50%" align="center">1. Live Application Screen Tour (9 Real Views)</th>
+      <th width="50%" align="center">2. Desktop Architecture, Security &amp; Buyout Package</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td valign="top">
-        Walk through all 7 primary workflow screens: Harvest Dashboard, 5-state Photo Analysis, Batch Progression Timeline (<code>LK-018</code>), Ripeness Tracking, Banana Records, Analysis History, and Farm Reports.
+        Walk through all 9 screens of the running `.NET 10` desktop application: Sign In, Create Account, Harvest Dashboard, 3-Step Analyze Image, Banana Records, Ripeness Tracking, Analysis History, Reports, and Settings.
       </td>
       <td valign="top">
         Review technical due-diligence details: local SQLite schema, Windows DPAPI credential storage, 600k PBKDF2 hashing, byte-derived MIME validation, 114-test baseline, and AS-IS buyout handover terms.
@@ -62,10 +62,10 @@
     </tr>
     <tr>
       <td align="center">
-        <strong><a href="modules/ai-analysis-and-tracking.md">Explore AI Analysis & Tracking -></a></strong>
+        <strong><a href="modules/ai-analysis-and-tracking.md">View All 9 Live App Screens -></a></strong>
       </td>
       <td align="center">
-        <strong><a href="modules/desktop-architecture-and-security.md">Explore Architecture & Buyout -></a></strong>
+        <strong><a href="modules/desktop-architecture-and-security.md">Explore Architecture &amp; Buyout -></a></strong>
       </td>
     </tr>
   </tbody>
@@ -73,26 +73,26 @@
 
 ---
 
-## Visual Highlights
+## Live Application Highlights
 
 <table>
   <tr>
     <td align="center" width="50%">
       <a href="modules/ai-analysis-and-tracking.md">
-        <img src="assets/screens/bananaai-dashboard.png" alt="BananaAI Dashboard" width="100%">
+        <img src="assets/screens/03-dashboard.png" alt="BananaAI Live WinForms Dashboard" width="100%">
       </a><br>
-      <sub><strong>Harvest Dashboard</strong>: Batch metrics, ripeness distribution & recent analyses</sub>
+      <sub><strong>Harvest Dashboard (Live App)</strong>: KPI cards, ripeness donut &amp; watch list</sub>
     </td>
     <td align="center" width="50%">
       <a href="modules/ai-analysis-and-tracking.md">
-        <img src="assets/screens/bananaai-analyze.png" alt="BananaAI Image Analysis Complete" width="100%">
+        <img src="assets/screens/04-analyze-image.png" alt="BananaAI Live WinForms Analyze Image" width="100%">
       </a><br>
-      <sub><strong>Analyze Image</strong>: Structured variety, ripeness & visible defect estimates</sub>
+      <sub><strong>Analyze Image (Live App)</strong>: Guided 3-step photo upload &amp; inspection flow</sub>
     </td>
   </tr>
 </table>
 
-*(All screenshots display illustrative sample data.)*
+*(All screenshots are captured from the running Windows desktop app using sample data.)*
 
 ---
 
