@@ -1,71 +1,107 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ba1z3r-logo-horizontal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/ba1z3r-logo-horizontal-light.svg">
-    <img alt="BA1Z3R Digital Studio" src="assets/ba1z3r-logo-horizontal-light.svg" width="380">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/ba1z3r-logo-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/ba1z3r-logo-horizontal-light.svg">
+    <img alt="BA1Z3R Digital Studio" src="assets/brand/ba1z3r-logo-horizontal-light.svg" width="380">
   </picture>
 </p>
 
-<h1 align="center">BananaAI — Desktop Banana Variety & Ripeness Intelligence</h1>
+<h1 align="center">BananaAI: Desktop Banana Variety & Ripeness Intelligence</h1>
 
 <p align="center">
-  <strong>Standalone Windows desktop application for Philippine banana variety classification, ripeness tracking, and batch quality reporting.</strong>
+  <strong>Skip months of UI engineering, database work, and testing. Acquire a complete, audited .NET 10 Windows desktop application for Philippine banana variety classification, ripeness tracking, and batch quality reporting.</strong>
 </p>
 
 <p align="center">
-  <img alt="Status: Complete" src="https://img.shields.io/badge/Status-Complete%20%26%20Verified-15803D?style=for-the-badge">
-  <img alt="Tests: 114/114 Passing" src="https://img.shields.io/badge/Automated%20Tests-114%2F114%20Passing-0A0A0A?style=for-the-badge">
-  <img alt="Availability: Complete Source-Code Buyout" src="https://img.shields.io/badge/Availability-Source--Code%20Buyout%20(AS--IS)-EA580C?style=for-the-badge">
+  <img alt="Status: Complete & Verified" src="https://img.shields.io/badge/Status-Complete%20%26%20Verified-15803D?style=for-the-badge">
+  <img alt="Automated Tests: 114/114 Passing" src="https://img.shields.io/badge/Automated%20Tests-114%2F114%20Passing-0A0A0A?style=for-the-badge">
+  <img alt="Availability: Complete Source-Code Buyout (AS-IS)" src="https://img.shields.io/badge/Availability-Source--Code%20Buyout%20(AS--IS)-EA580C?style=for-the-badge">
 </p>
 
-> **Public Showcase Only:** This repository presents the product overview and UI previews of **BananaAI**. Source code and compiled binaries are proprietary and are **not** publicly distributed.
+> **Public Showcase Only:** **BananaAI** is feature-complete, frozen, and offered for **Complete Source-Code Buyout (AS-IS)**. Source code and compiled binaries are proprietary and are not publicly distributed.
 
 ---
 
-## Overview
+## Built for Growers, Packing Bays & Agri-Researchers
 
-**BananaAI** is a completed `.NET 10` Windows desktop application engineered by **BA1Z3R Digital Studio** to help growers, quality managers, and agri-researchers classify Philippine banana varieties (**Cavendish, Lakatan, Latundan, Saba**), estimate peel ripeness and visible quality defects from photos, track harvest batches over time, and export structured reports.
-
----
-
-## Technical Highlights
-
-- **Platform & Runtime:** `.NET 10` (`net10.0-windows`) WinForms desktop application with responsive windowed (`1440×900`) and full-screen (`1920×1080+`) layouts.
-- **Local-First Storage & Security:**
-  - Embedded **SQLite** database (`%LocalAppData%\BananaAI\`) — zero cloud database required.
-  - Per-user **Windows DPAPI** encryption for Gemini API credentials.
-  - Versioned `600,000`-iteration PBKDF2 password hashing and login lockout protection.
-- **Structured AI Analysis:** Multimodal banana photo classification returning variety probabilities, ripeness stage, visible surface quality observations (spots, bruising, discoloration), and clear separation between AI estimates and human-confirmed batch observations.
-- **Complete Modern Desktop UX:** Light / Dark / System theme support, `Ctrl+K` Command Palette, 60fps smooth transitions, toast notifications, and full end-to-end screens (`Sign In`, `Create Account`, `Dashboard`, 5-state `Analyze Image`, `Banana Records`, `Ripeness Tracking`, `Analysis History`, `Reports`, `Batch Detail`, and 4-tab `Settings`).
-- **Verified Quality:** Clean build (`0 warnings, 0 errors`) with **`114/114` passing automated tests**.
+**BananaAI** is a standalone Windows desktop application built by **BA1Z3R Digital Studio**. Operators upload a photo to get structured AI estimates for **Cavendish, Lakatan, Latundan, or Saba** variety, current peel ripeness, and surface defects, then record human-confirmed physical observations over time to track each harvest batch toward its target ripeness window.
 
 ---
 
-## UI Previews
+## Verified Engineering Scorecard
 
-### Dashboard — Harvest Overview & Ripeness Distribution
-![BananaAI Dashboard](assets/bananaai-dashboard.png)
+| Component | Verified Baseline |
+| :--- | :--- |
+| **Platform & Runtime** | `.NET 10` (`net10.0-windows`) WinForms desktop application |
+| **Build Health** | `0` compiler warnings, `0` errors across Debug and Release |
+| **Automated Test Suite** | **`114/114` passing xUnit tests** covering auth, DPAPI, MIME safety, UI & flow logic |
+| **Supported Banana Varieties** | Philippine varieties: `Cavendish`, `Lakatan`, `Latundan`, `Saba` |
+| **Local Persistence** | Embedded **SQLite** database (`%LocalAppData%\BananaAI\`) with zero cloud DB cost |
+| **Security Controls** | Per-user **Windows DPAPI** API key encryption + `600,000`-iteration PBKDF2 auth & lockout |
+| **Desktop UX** | Light / Dark / System themes, `Ctrl+K` Command Palette, responsive `1440x900` & `1920x1080+` layouts |
 
-### Analyze Image — Variety, Ripeness & Surface Quality Estimates
-![BananaAI Analyze Image](assets/bananaai-analyze.png)
+---
 
-### Ripeness Tracking — Batch Timeline & Target Windows
-![BananaAI Ripeness Tracking](assets/bananaai-ripeness.png)
+## Explore BananaAI
 
-### Reports — Batch Activity & Quality Summary
-![BananaAI Reports](assets/bananaai-reports.png)
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="center">1. AI Analysis, Batch Tracking & Reporting</th>
+      <th width="50%" align="center">2. Desktop Architecture, Security & Buyout Package</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        Walk through all 7 primary workflow screens: Harvest Dashboard, 5-state Photo Analysis, Batch Progression Timeline (<code>LK-018</code>), Ripeness Tracking, Banana Records, Analysis History, and Farm Reports.
+      </td>
+      <td valign="top">
+        Review technical due-diligence details: local SQLite schema, Windows DPAPI credential storage, 600k PBKDF2 hashing, byte-derived MIME validation, 114-test baseline, and AS-IS buyout handover terms.
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <strong><a href="modules/ai-analysis-and-tracking.md">Explore AI Analysis & Tracking -></a></strong>
+      </td>
+      <td align="center">
+        <strong><a href="modules/desktop-architecture-and-security.md">Explore Architecture & Buyout -></a></strong>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Visual Highlights
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="modules/ai-analysis-and-tracking.md">
+        <img src="assets/screens/bananaai-dashboard.png" alt="BananaAI Dashboard" width="100%">
+      </a><br>
+      <sub><strong>Harvest Dashboard</strong>: Batch metrics, ripeness distribution & recent analyses</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="modules/ai-analysis-and-tracking.md">
+        <img src="assets/screens/bananaai-analyze.png" alt="BananaAI Image Analysis Complete" width="100%">
+      </a><br>
+      <sub><strong>Analyze Image</strong>: Structured variety, ripeness & visible defect estimates</sub>
+    </td>
+  </tr>
+</table>
 
 *(All screenshots display illustrative sample data.)*
 
 ---
 
-## Source-Code Buyout Availability
+## What Is Included in the Complete Source-Code Buyout (AS-IS)
 
-**BananaAI** is feature-complete, frozen, and available for **Complete Source-Code Buyout (AS-IS)** directly from **BA1Z3R Digital Studio**.
-
-- Clean source handover with full test suite (`114/114` passing) and project documentation.
-- Sold strictly on an **AS-IS** basis upon signed Source Code Sale & IP Assignment Agreement and cleared payment.
-- Buyer brings their own commercial brand name and Gemini API key.
+1. **Full `.NET 10` C# Codebase:** Clean WinForms UI, service layer, custom chart/card controls, and SQLite data layer.
+2. **114-Test xUnit Verification Suite:** Automated regression coverage verified at `114/114` passing.
+3. **Complete Screen System:** Sign In, Create Account, Dashboard, 5-state Analyze Image, Banana Records, Ripeness Tracking, Analysis History, Reports, Batch Detail, 4-tab Settings, and `Ctrl+K` Command Palette.
+4. **Formal IP Handover:** Clean secret-free export package upon signed **Source Code Sale & IP Assignment Agreement** and cleared payment (buyer supplies their own commercial brand name and Gemini API key).
 
 ### Buyout Inquiries
 Interested in acquiring the complete BananaAI codebase?
